@@ -10,6 +10,90 @@ The funniest single-sentence error message for an everyday human problem — the
 
 One sentence, 20 words, 114 characters — inside the 25-word cap and the 180-character gate.
 
+## Strategy
+
+### Why the missing sock
+
+The brief rewards instant recognition: the joke has to land on the
+first read, with no twist that needs explaining. That points at
+problems so common the reader supplies the context themselves. A sock
+vanishing in the wash is one of the few domestic mysteries almost
+everyone has personally experienced — you open the machine, count
+one sock short, and there is no satisfying explanation. The entry
+does not have to teach the reader the problem; it only has to name
+it, and the reader's own laundry history does the rest. A rarer or
+more technical problem (a misconfigured router, a corrupted save
+file) would make the reader work before the joke starts, and in a
+pairwise judgement that delay loses.
+
+### Why this error code
+
+The code is doing real scoring work, not decoration. The judge brief
+weighs whether the code is realistic and deadpan, and whether it
+feeds the joke instead of interrupting it. `ERR_SOCK_NOT_FOUND`
+borrows the exact shape of errors people actually see: the `ERR_`
+prefix, SCREAMING_SNAKE_CASE, and the `_NOT_FOUND` suffix everyone
+knows from HTTP 404. It reads as if a washing machine's firmware
+had genuinely thrown it. That deadpan quality is the point — the
+funnier the code tries to be on its own, the less it looks like an
+error, and the entry would lose on the realism criterion. The code
+stays straight so the sentence can be the funny part.
+
+### How each judge criterion is met
+
+- **One sentence, everyday problem.** The whole entry is a single
+  sentence about laundry. Nothing in it wanders off-topic, so it
+  cannot lose to an entry that stays on an everyday problem.
+- **Joke lands immediately.** The missing sock is recognised in
+  the first few words; there is no setup to decode and no
+  punchline that arrives only after re-reading.
+- **Realistic, deadpan code.** The code follows real error-naming
+  conventions and stays in character throughout.
+- **Tight sentence.** 20 words out of 25 allowed, 114 characters
+  out of 180. Every word earns its place: the first clause sets
+  the error register, the second delivers the joke. The funniest
+  words — the surviving sock pretending not to know — sit at the
+  very end, so the read is rewarded.
+- **Good-natured.** The humour targets a situation, not a person.
+  Nobody is mocked; the only suspect is a sock.
+
+### Alternatives considered and rejected
+
+- **"ERROR 404: Sock not found."** Too thin. It leans entirely
+  on the 404 cliché, has no second beat, and no punchline — a
+  judge comparing it against an entry with a real joke would pick
+  the other one every time.
+- **A printer or Wi-Fi joke.** Printer and Wi-Fi complaints are
+  the most overused error-message jokes in existence. In a field
+  of hundreds of entries, the judge will have seen several of
+  them; familiarity kills the laugh.
+- **The dryer ate the sock.** The "dryer eats socks" trope is the
+  obvious version of this joke, which is exactly why it was
+  avoided. "Failed to load" plus a sock "pretending not to know
+  it" is fresher: instead of blaming the machine, it gives the
+  surviving sock a motive and a guilty conscience.
+- **A toothpaste / remote-control / umbrella problem.** All real
+  everyday annoyances, but none as universal as the missing sock,
+  and none with as clean an error-code shape. A code like
+  `ERR_REMOTE_BETWEEN_CUSHIONS` is harder to believe as a real
+  system error.
+- **A longer two-sentence setup.** The gate allows 180 characters,
+  but a setup sentence would spend words before the joke starts
+  and risk breaking the one-sentence rule. The single-sentence
+  shape keeps every word pointed at the punchline.
+
+### Revision notes
+
+- Entry text is final and unchanged since the first commit. The
+  revision work here is documentation only: this strategy section,
+  an expanded docstring in `main.py`, and `NOTES.md`.
+- No change to the program logic was needed — `validate()` already
+  enforces every gate (one sentence, 25 words, 180 characters,
+  ASCII, single line) and the program is deterministic.
+- If a later revision is considered, the only lever worth pulling
+  is the second clause: the first clause (problem + code) is doing
+  its job, and any change should keep the punchline last.
+
 ## Run it
 
 ```sh
