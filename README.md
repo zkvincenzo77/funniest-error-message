@@ -82,6 +82,61 @@ stays straight so the sentence can be the funny part.
   and risk breaking the one-sentence rule. The single-sentence
   shape keeps every word pointed at the punchline.
 
+### Why this wins the first read
+
+The first read is a race against the other entry, not a solo
+performance. The judge reads two lines and picks the one that
+made them react first, so the entry is built to be understood
+faster than whatever sits next to it. Three things decide that
+race:
+
+- **The code parses before the prose.** `ERR_SOCK_NOT_FOUND`
+  tells the judge the subject (a sock) and the register (an
+  error report) before a single word of the sentence is read.
+  While the opposing entry is still spending its first words on
+  setup, ours has already delivered its premise.
+- **Nothing in the sentence needs imagining.** Every clause
+  describes something the reader has lived through. There is no
+  clause that asks the reader to picture an unfamiliar situation
+  before the joke can start, so no time is lost on decoding.
+- **The punchline is a verb, not a noun.** "Pretending" is an
+  action the reader pictures instantly — a sock, mid-lie. A
+  punchline that is a thing ("the dryer") needs a second of
+  assembly before it becomes funny; a punchline that is an
+  action plays like a scene, and scenes land faster than
+  labels. The good-natured target helps too: because the joke
+  aims at a situation and not a person, there is no hesitation
+  ("is this mean?") between reading and reacting.
+
+### What could beat this entry
+
+Honest weaknesses, so the next revision knows where to look:
+
+- **A code that is itself a joke.** Ours keeps the code straight,
+  which is the safe play on the realism criterion. But an entry
+  whose code names the failure so precisely that the code itself
+  becomes the punchline — while still looking like a real error —
+  could take the code criterion by a wider margin than ours does.
+  That is the thinnest edge in this entry.
+- **A shorter setup clause.** Our turn arrives after roughly
+  twelve words of setup; an opponent with the same two-beat shape
+  but a five-word setup gets its punchline out sooner. The defence
+  is that our setup words are doing register work (holding the
+  deadpan voice), not filler — but a shorter setup that still
+  holds the register would be strictly better.
+- **Recency bias in the judge.** An entry about a problem the
+  judge personally fought that morning (a Wi-Fi outage, a dead
+  phone battery) can overperform on first read for reasons that
+  have nothing to do with craft. Universality is the best hedge
+  against that, and laundry is close to the most universal
+  domestic problem there is.
+- **A twist instead of a personification.** A second beat built
+  on a twist can feel cleverer on first read than a second beat
+  built on personification. The trade is that twists need setup,
+  and setup costs words; personification is free because the
+  reader supplies the social script. Against a twist entry, this
+  one wins on economy and loses on surprise — a fair fight.
+
 ### Revision notes
 
 - Entry text is final and unchanged since the first commit. The

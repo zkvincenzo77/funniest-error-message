@@ -106,6 +106,47 @@ Honest assessment of the weaknesses, for any future revision:
 - No randomness or templating in the program: the output is one
   fixed string, so the two grading runs produce identical bytes.
 
+## Rhythm: this line against the rejected ones
+
+The entry's cadence is three beats with a hard stop between the
+first and the second. The code is staccato — `ERR_SOCK_NOT_FOUND`
+followed by a colon that acts like a drum hit: "error report
+starts here." Then the flat fact runs nine words at a steady pace
+("One sock failed to load after the wash cycle"), which is the
+boring middle a real error report would have. Then the turn runs
+ten words ("and the other sock is pretending not to know it") and
+accelerates: the word doing the work, "pretending", sits at
+position sixteen of twenty, late enough to feel earned and early
+enough that the final three words ("not to know it") land as a
+short tail. The line ends cleanly instead of trailing off because
+the tail is short.
+
+Compare that shape with the candidates that were rejected:
+
+- **"ERROR 404: Sock not found."** Two beats, no turn. The rhythm
+  is code plus label, which reads like a status line rather than
+  a story. There is no acceleration and no payoff — the line ends
+  exactly where it started, at the fact of the missing sock.
+- **The dryer trope ("the dryer ate my sock").** One beat, past
+  tense, no second clause. Its rhythm is a complaint, not a
+  report: it states a grievance and stops. It also has no
+  character to carry the joke — the dryer is a machine doing
+  what machines do, so there is no betrayal and no one lying.
+- **A hypothetical Wi-Fi line ("ERR_NO_SIGNAL: the Wi-Fi left
+  the house and took the password with it").** This one has a
+  similar two-beat shape, but its second beat is an escape, not
+  a betrayal. Escape is less funny than betrayal because nobody
+  is lying to anyone — the Wi-Fi simply left. It also lacks the
+  pair dynamic: Wi-Fi is a utility, not one of a matching pair,
+  so there is no buddy-comedy shape for the reader to recognise.
+  The sock line wins the rhythm contest because its second beat
+  has a liar in it, and liars are funnier than leavers.
+
+The general rule that falls out of the comparison: a funny error
+message wants its second beat to contain a small act of bad faith
+— pretending, hiding, covering up — rather than a mere
+malfunction. Malfunctions are sad; cover-ups are funny.
+
 ## Verification
 
 - `python3 main.py` run twice into different output directories;
